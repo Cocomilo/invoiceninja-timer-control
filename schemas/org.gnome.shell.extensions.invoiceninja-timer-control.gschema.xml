@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
-  <schema id="org.gnome.shell.extensions.invoiceninja-timer"
-          path="/org/gnome/shell/extensions/invoiceninja-timer/">
+  <schema id="org.gnome.shell.extensions.invoiceninja-timer-control"
+          path="/org/gnome/shell/extensions/invoiceninja-timer-control/">
 
     <key name="base-url" type="s">
       <default>"https://invoice.connectai.be"</default>

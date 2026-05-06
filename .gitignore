@@ -13,5 +13,5 @@ schemas/gschemas.compiled
 *.tmp
 
 # Just in case anyone runs entries.json from inside the repo dir
-# (the real journal lives in ~/.local/share/invoiceninja-timer/)
+# (the real journal lives in ~/.local/share/invoiceninja-timer-control/)
 entries.json

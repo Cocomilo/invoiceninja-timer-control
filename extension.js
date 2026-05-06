@@ -174,7 +174,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
 
         this._initAsync().catch(e => {
             this._picker.setError(`Setup failed: ${e.message}`);
-            console.error('[invoiceninja-timer] enable() failed', e);
+            console.error('[invoiceninja-timer-control] enable() failed', e);
         });
     }
 
@@ -200,7 +200,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
         this._timer.connect('state-changed', () => this._refreshIndicator());
         this._timer.connect('tick', () => this._refreshIndicator());
         this._timer.connect('sync-error', (_t, msg) => {
-            console.warn('[invoiceninja-timer]', msg);
+            console.warn('[invoiceninja-timer-control]', msg);
         });
 
         // Render whatever cache we have, then refresh in the background.
@@ -232,7 +232,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
                 billable: this._settingsStore.defaultBillable,
             });
         } catch (e) {
-            console.error('[invoiceninja-timer] start failed', e);
+            console.error('[invoiceninja-timer-control] start failed', e);
         }
     }
 
@@ -295,7 +295,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
                             await this._api.updateTask(createdId, fixups);
                         } catch (e) {
                             console.warn(
-                                '[invoiceninja-timer] post-create fixup failed:',
+                                '[invoiceninja-timer-control] post-create fixup failed:',
                                 e?.message ?? e
                             );
                         }
@@ -323,7 +323,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
                         description, billable,
                     });
                 } catch (e) {
-                    console.error('[invoiceninja-timer] create task failed', e);
+                    console.error('[invoiceninja-timer-control] create task failed', e);
                 }
             },
         });
@@ -346,7 +346,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
                     }
                 } catch (e) {
                     console.warn(
-                        '[invoiceninja-timer] remote delete failed; '
+                        '[invoiceninja-timer-control] remote delete failed; '
                         + 'removing locally anyway',
                         e
                     );
@@ -376,7 +376,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
                     }
                 } catch (e) {
                     console.warn(
-                        '[invoiceninja-timer] remote edit failed; '
+                        '[invoiceninja-timer-control] remote edit failed; '
                         + 'updating locally anyway',
                         e
                     );
@@ -403,7 +403,7 @@ export default class InvoiceNinjaTimerExtension extends Extension {
             this._recent?.rebuild();
             this._history?.rebuild();
         } catch (e) {
-            console.error('[invoiceninja-timer] stop failed', e);
+            console.error('[invoiceninja-timer-control] stop failed', e);
         }
     }
 

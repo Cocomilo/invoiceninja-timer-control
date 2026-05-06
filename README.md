@@ -10,7 +10,7 @@ A GNOME Shell extension that tracks time straight into a self-hosted [Invoice Ni
 - Auto-stop when switching tasks
 - Tabbed menu — **Control** (search + recent panel) and **History** (today/week totals, 7-day bar chart, full entries list)
 - Edit and delete time entries (local + Invoice Ninja in sync)
-- Local journal of all entries at `~/.local/share/invoiceninja-timer/entries.json` — survives shell restarts and IN downtime
+- Local journal of all entries at `~/.local/share/invoiceninja-timer-control/entries.json` — survives shell restarts and IN downtime
 - API token stored in the GNOME keyring (libsecret), never on disk in plaintext
 - Resilient: if the Invoice Ninja request fails on stop, the entry is still preserved locally
 
@@ -24,15 +24,15 @@ A GNOME Shell extension that tracks time straight into a self-hosted [Invoice Ni
 Clone or symlink the repo into your GNOME extensions directory, compile the schema, log out / log back in, then enable the extension:
 
 ```bash
-git clone https://github.com/<your-user>/invoiceninja-timer.git \
-  ~/.local/share/gnome-shell/extensions/invoiceninja-timer@connectai.be
+git clone https://github.com/<your-user>/invoiceninja-timer-control.git \
+  ~/.local/share/gnome-shell/extensions/invoiceninja-timer-control@connectai.be
 
 glib-compile-schemas \
-  ~/.local/share/gnome-shell/extensions/invoiceninja-timer@connectai.be/schemas
+  ~/.local/share/gnome-shell/extensions/invoiceninja-timer-control@connectai.be/schemas
 
 # Wayland: log out + log back in for the shell to discover the extension.
-gnome-extensions enable invoiceninja-timer@connectai.be
-gnome-extensions prefs invoiceninja-timer@connectai.be
+gnome-extensions enable invoiceninja-timer-control@connectai.be
+gnome-extensions prefs invoiceninja-timer-control@connectai.be
 ```
 
 In the preferences window:
@@ -81,8 +81,8 @@ ui/
 After **JS-only** changes, reload the extension (no logout):
 
 ```bash
-gnome-extensions disable invoiceninja-timer@connectai.be \
-  && gnome-extensions enable invoiceninja-timer@connectai.be
+gnome-extensions disable invoiceninja-timer-control@connectai.be \
+  && gnome-extensions enable invoiceninja-timer-control@connectai.be
 ```
 
 After **schema** changes, recompile and log out / log back in:
@@ -95,7 +95,7 @@ glib-compile-schemas schemas/
 Tail logs:
 
 ```bash
-journalctl --user -f -o cat /usr/bin/gnome-shell | grep invoiceninja
+journalctl --user -f -o cat /usr/bin/gnome-shell | grep invoiceninja-timer-control
 ```
 
 ## Status
@@ -114,4 +114,4 @@ Known limitations:
 
 ## Acknowledgements
 
-Built with the help of [Claude Code](https://claude.com/claude-code).
+Built with the help of [Claude Code] - yes this is vibecode if you can call it that way. Check code first :) (https://claude.com/claude-code).

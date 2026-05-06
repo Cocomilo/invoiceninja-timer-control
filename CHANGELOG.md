@@ -20,7 +20,7 @@ and the project tries to adhere to [Semantic Versioning](https://semver.org/).
   - Default-billable toggle
   - Cache TTL spinner
 - Invoice Ninja v5 REST client (Soup 3, async/Promise) with `X-API-TOKEN` auth and a typed `ApiError`
-- Local entries journal at `~/.local/share/invoiceninja-timer/entries.json` (atomic write)
+- Local entries journal at `~/.local/share/invoiceninja-timer-control/entries.json` (atomic write)
 - GSettings cache for clients, projects, tasks, users and task statuses (TTL-aware refresh)
 - Timer state machine with persistence to GSettings — running state survives shell restarts
 - Auto-stop the running timer when the user picks a different task or creates a new one (with desktop notification)
@@ -35,5 +35,5 @@ and the project tries to adhere to [Semantic Versioning](https://semver.org/).
 
 - Versioning starts at `0.1.0`. The `metadata.json` `shell-version` is `["46"]`.
 
-[Unreleased]: https://github.com/<your-user>/invoiceninja-timer/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/<your-user>/invoiceninja-timer/releases/tag/v0.1.0
+[Unreleased]: https://github.com/<your-user>/invoiceninja-timer-control/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/<your-user>/invoiceninja-timer-control/releases/tag/v0.1.0
