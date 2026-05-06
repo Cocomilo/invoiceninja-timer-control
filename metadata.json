@@ -1,0 +1,9 @@
+{
+  "uuid": "invoiceninja-timer@connectai.be",
+  "name": "Invoice Ninja Timer",
+  "description": "Top-bar time tracker that books hours straight into a self-hosted Invoice Ninja v5 instance.",
+  "shell-version": ["46"],
+  "url": "https://invoice.connectai.be",
+  "settings-schema": "org.gnome.shell.extensions.invoiceninja-timer",
+  "version-name": "0.1.0"
+}

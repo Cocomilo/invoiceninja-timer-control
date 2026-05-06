@@ -1,0 +1,17 @@
+# Compiled GSettings schemas (rebuild on each install)
+schemas/gschemas.compiled
+
+# Editor / OS junk
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local backup / temp files
+*.bak
+*.tmp
+
+# Just in case anyone runs entries.json from inside the repo dir
+# (the real journal lives in ~/.local/share/invoiceninja-timer/)
+entries.json

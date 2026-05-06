@@ -1,0 +1,203 @@
+.inj-panel-box {
+    spacing: 4px;
+}
+
+.inj-panel-icon {
+    icon-size: 16px;
+}
+
+.inj-timer-label {
+    padding-left: 4px;
+    font-feature-settings: "tnum";
+}
+
+.inj-icon-running {
+    color: #2ec27e; /* GNOME green */
+}
+
+.inj-timer-label-running {
+    color: #2ec27e;
+    font-weight: bold;
+}
+
+/* Tabs bar */
+.inj-tabs-item {
+    padding: 4px 8px;
+}
+.inj-tabs-bar {
+    spacing: 4px;
+    background-color: rgba(0, 0, 0, 0.18);
+    border-radius: 6px;
+    padding: 3px;
+}
+.inj-tab {
+    padding: 5px 10px;
+    border-radius: 4px;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.65);
+    font-weight: 500;
+    transition-duration: 100ms;
+    text-align: center;
+}
+.inj-tab:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.9);
+}
+.inj-tab.active {
+    background-color: rgba(53, 132, 228, 0.85);
+    color: #ffffff;
+    font-weight: bold;
+}
+.inj-tab.active:hover {
+    background-color: rgba(53, 132, 228, 1);
+}
+
+/* Totals strip */
+.inj-totals-item {
+    padding: 8px 12px 4px 12px;
+}
+.inj-totals {
+    spacing: 12px;
+}
+.inj-totals-cell {
+    spacing: 0;
+}
+.inj-totals-label {
+    font-size: 0.78em;
+    opacity: 0.55;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.inj-totals-value {
+    font-size: 1.25em;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.95);
+    font-feature-settings: "tnum";
+}
+
+/* Chart */
+.inj-chart-item {
+    padding: 0 8px 4px 8px;
+}
+.inj-chart {
+    border-radius: 4px;
+}
+
+/* History entry edit + delete buttons */
+.inj-entry-edit {
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 4px;
+}
+.inj-entry-edit:hover {
+    background-color: rgba(53, 132, 228, 0.18);
+}
+
+/* Search entry inside the panel menu */
+.inj-search-item {
+    padding: 4px 8px;
+}
+
+.inj-search-entry {
+    min-width: 280px;
+    border-radius: 6px;
+    padding: 4px 8px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid transparent;
+}
+.inj-search-entry:focus {
+    border-color: rgba(53, 132, 228, 0.5);
+    background-color: rgba(255, 255, 255, 0.12);
+}
+.inj-search-icon {
+    padding-right: 4px;
+    opacity: 0.6;
+}
+
+.inj-sync-dot {
+    padding-right: 8px;
+    font-size: 14px;
+}
+
+.inj-entry-title {
+    font-weight: bold;
+}
+
+.inj-entry-subtitle {
+    font-size: 0.9em;
+    opacity: 0.75;
+}
+
+.inj-entry-delete {
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 6px;
+}
+.inj-entry-delete:hover {
+    background-color: rgba(255, 0, 0, 0.15);
+}
+
+/* Modal dialog styles */
+.inj-dialog .inj-dialog-content {
+    spacing: 10px;
+    padding: 8px 4px;
+    min-width: 360px;
+}
+.inj-dialog-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    padding-bottom: 4px;
+}
+.inj-dialog-fieldlabel {
+    font-size: 0.9em;
+    opacity: 0.8;
+    padding-top: 6px;
+}
+.inj-dialog-subtle {
+    font-size: 0.9em;
+    opacity: 0.7;
+}
+.inj-dialog-entry {
+    min-width: 340px;
+}
+.inj-dialog-dropdown {
+    padding: 6px 10px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+.inj-dialog-dropdown:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+.inj-dialog-cbrow {
+    spacing: 8px;
+    padding-top: 8px;
+}
+
+.inj-dialog-scroll {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.18);
+    min-height: 60px;
+}
+
+.inj-dialog-list {
+    spacing: 0;
+}
+
+.inj-dialog-listitem {
+    padding: 4px 10px;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+}
+.inj-dialog-listitem:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+.inj-dialog-listitem.selected {
+    background-color: rgba(53, 132, 228, 0.4);
+    font-weight: bold;
+}
+.inj-dialog-listitem.selected:hover {
+    background-color: rgba(53, 132, 228, 0.55);
+}

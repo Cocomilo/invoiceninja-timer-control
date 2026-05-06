@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.invoiceninja-timer"
+          path="/org/gnome/shell/extensions/invoiceninja-timer/">
+
+    <key name="base-url" type="s">
+      <default>"https://invoice.connectai.be"</default>
+      <summary>Invoice Ninja base URL</summary>
+      <description>Root URL of the self-hosted Invoice Ninja v5 instance, without trailing slash.</description>
+    </key>
+
+    <key name="default-billable" type="b">
+      <default>true</default>
+      <summary>Default billable flag for new time entries</summary>
+    </key>
+
+    <key name="cache-ttl-minutes" type="i">
+      <default>30</default>
+      <range min="1" max="1440"/>
+      <summary>Minutes between automatic refreshes of the clients/tasks cache</summary>
+    </key>
+
+    <key name="clients-cache" type="s">
+      <default>"[]"</default>
+      <summary>JSON-encoded cached client list</summary>
+    </key>
+
+    <key name="tasks-cache" type="s">
+      <default>"{}"</default>
+      <summary>JSON-encoded cached tasks, keyed by client id</summary>
+    </key>
+
+    <key name="projects-cache" type="s">
+      <default>"{}"</default>
+      <summary>JSON-encoded cached projects, keyed by client id</summary>
+    </key>
+
+    <key name="users-cache" type="s">
+      <default>"[]"</default>
+      <summary>JSON-encoded cached users (account-wide)</summary>
+    </key>
+
+    <key name="task-statuses-cache" type="s">
+      <default>"[]"</default>
+      <summary>JSON-encoded cached task statuses (account-wide)</summary>
+    </key>
+
+    <key name="cache-refreshed-at" type="x">
+      <default>0</default>
+      <summary>Unix timestamp of the last successful cache refresh</summary>
+    </key>
+
+    <key name="running-timer" type="s">
+      <default>""</default>
+      <summary>JSON-encoded running timer state</summary>
+      <description>Empty string when no timer is running. Otherwise: {"taskId": str, "startedAt": int, "description": str, "billable": bool, "pendingStop": int|null}.</description>
+    </key>
+
+    <key name="recent-task-ids" type="as">
+      <default>[]</default>
+      <summary>Most recently used task IDs, newest first</summary>
+    </key>
+
+  </schema>
+</schemalist>
